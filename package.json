@@ -1,0 +1,25 @@
+{
+  "name": "remotion-prj",
+  "version": "1.0.0",
+  "description": "Remotion explainer video about the Antarctic Treaty",
+  "scripts": {
+    "dev": "remotion studio src/index.jsx --no-open --port 3000",
+    "generate:narration": "powershell -ExecutionPolicy Bypass -File scripts/generate-narration.ps1",
+    "generate:narration:cats": "powershell -ExecutionPolicy Bypass -File scripts/generate-rescue-cat-narration.ps1",
+    "studio": "remotion studio src/index.jsx",
+    "studio:web": "remotion studio src/index.jsx --no-open --port 3000",
+    "render": "remotion render src/index.jsx AntarcticTreatyExplainer out/antarctic-treaty-narrated.mp4",
+    "render:cats": "remotion render src/index.jsx RescueCatMicrochipExplainer out/rescue-cat-ic-chip.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.435",
+    "@remotion/media": "^4.0.435",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.435"
+  }
+}
